@@ -3,6 +3,8 @@
 Shape-checked neural networks in Lean 4, an exact PyTorch → Lean importer, and **machine-checked
 interval-bound-propagation (IBP) certificates** over ℝ.
 
+![Structure](IMG_3512.jpeg)
+
 ## Quick start
 ```bash
 curl https://raw.githubusercontent.com/leanprover/elan/master/elan-init.sh -sSf | sh
